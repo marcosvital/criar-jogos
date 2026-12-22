@@ -90,6 +90,11 @@ O [Pygame](https://www.pygame.org/news) é uma biblioteca gratuita e de código 
 O [PlayCanvas](https://playcanvas.com) é um website gratuito que não requer conhecimentos de programação, com código aberto (MIT), acessível diretamente pelo navegador em versão em desktop e também compatível com dispositivos móveis. Disponível em inglês e japonês, concentra seus recursos e tutoriais no site oficial. A ferramenta permite criar jogos de diversos gêneros, muitos deles gratuitos, mas vai além do universo dos games, oferecendo também a possibilidade de desenvolver aplicativos em geral para smartphones. Essa flexibilidade amplia seu potencial de uso, embora se distancie do foco exclusivo em criação de jogos.
 
 ***
+## Quarry
+
+O [Quarry](https://thestoryshack.com/pt/writer/interactive-story-maker/) permite criar histórias interativas em português, pelo navegador e sem programar. Em uma aula sobre ecossistemas, por exemplo, a turma pode decidir como recuperar uma área desmatada e testar como cada decisão muda as opções seguintes. É preciso criar uma conta. Há um plano gratuito e recursos pagos.
+
+***
 ## Roblox Studio
 
 O [Roblox Studio](https://create.roblox.com/) é um software gratuito no qual a programação é opcional para criação de jogos, disponível em Windows e Mac, além de estar integrada ao site oficial. Com suporte em mais de 15 idiomas, incluindo inglês e português, oferece ainda uma grande variedade de tutoriais e materiais no YouTube. A ferramenta permite criar jogos em 3D de diferentes estilos, entretanto, a utilização pode ser um pouco desafiadora para quem não está familiarizado com game engines mais robustas. É bastante popular entre crianças e adolescentes, que já estão familiarizados com o universo do Roblox. Como consequência, a adesão a projetos didáticos criados dentro da plataforma tende a ser significativa, justamente por fazer parte do cotidiano desse público. Embora utilize código restrito, a imensa quantidade de jogos gratuitos disponíveis e a ampla comunidade tornam o Roblox Studio uma opção bastante atrativa para experiências de aprendizado gamificado.
